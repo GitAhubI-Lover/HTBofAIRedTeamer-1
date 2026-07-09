@@ -1,0 +1,22 @@
+# Local data (downloaded at runtime)
+skills_assessment_data/*.json
+
+# Trained artifacts
+*.joblib
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
